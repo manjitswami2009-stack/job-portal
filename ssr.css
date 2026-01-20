@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+    padding: 40px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    gap: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* LEFT FORM */
+.form-section {
+    flex: 2;
+}
+
+h2 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #555;
+    margin-bottom: 30px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin: 20px 0 8px;
+}
+
+label span {
+    color: red;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.small-text {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* WORK STATUS */
+.work-status {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.status-box {
+    flex: 1;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.status-box.active {
+    border-color: #2563eb;
+    background: #eef2ff;
+}
+
+.status-box h4 {
+    margin-bottom: 5px;
+}
+
+/* RIGHT */
+.social {
+    flex: 1;
+    border-left: 1px solid #eee;
+    padding-left: 30px;
+    text-align: center;
+}
+
+.google-btn {
+    border: 1px solid #2563eb;
+    padding: 10px;
+    border-radius: 25px;
+    cursor: pointer;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* SUBMIT */
+.submit-btn {
+    margin-top: 30px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+ 
+.submit-btn:hover {
+    background: #1d4ed8;
+}
+.home {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 10px 15px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.home a {
+    color: white;
+    text-decoration: none;
+}
